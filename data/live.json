@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-08T02:58:45.048Z",
+  "updatedAt": "2026-12-15T10:49:01.819Z",
   "seed": false,
   "totalDebtB": {
-    "value": 40807.6952255505,
-    "asOf": "2026-12-04",
+    "value": 40808.018192972595,
+    "asOf": "2026-12-11",
     "source": "Treasury Fiscal Data: Debt to the Penny"
   },
   "debtHeldByPublicB": {
-    "value": 33053.363393257576,
-    "asOf": "2026-12-04",
+    "value": 33041.15439021856,
+    "asOf": "2026-12-11",
     "source": "Treasury Fiscal Data: Debt to the Penny"
   },
   "intragovDebtB": {
-    "value": 7754.33183229292,
-    "asOf": "2026-12-04",
+    "value": 7766.86380275403,
+    "asOf": "2026-12-11",
     "source": "Treasury Fiscal Data: Debt to the Penny"
   },
   "debtSubjectToLimitB": {
-    "value": 40603.93,
-    "asOf": "2026-12-04",
+    "value": 40604.554,
+    "asOf": "2026-12-11",
     "source": "Treasury Fiscal Data: Daily Treasury Statement, Debt Subject to Limit"
   },
   "debtLimitB": {
     "value": 41103.996,
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-11",
     "source": "Treasury Fiscal Data: Daily Treasury Statement, Debt Subject to Limit"
   },
   "avgInterestRate": {
@@ -32,33 +32,33 @@
     "source": "Treasury Fiscal Data: Average Interest Rates on U.S. Treasury Securities"
   },
   "yield2y": {
-    "value": 0.0479,
-    "asOf": "2026-12-07",
+    "value": 0.0472,
+    "asOf": "2026-12-14",
     "source": "U.S. Treasury daily par yield curve rates"
   },
   "yield10y": {
-    "value": 0.0501,
-    "asOf": "2026-12-07",
+    "value": 0.048600000000000004,
+    "asOf": "2026-12-14",
     "source": "U.S. Treasury daily par yield curve rates"
   },
   "yield30y": {
-    "value": 0.0537,
-    "asOf": "2026-12-07",
+    "value": 0.0524,
+    "asOf": "2026-12-14",
     "source": "U.S. Treasury daily par yield curve rates"
   },
   "fytdReceiptsB": {
-    "value": 5403.32790559358,
-    "asOf": "2026-10-31",
+    "value": 726.0395858486801,
+    "asOf": "2026-11-30",
     "source": "Treasury Fiscal Data: Monthly Treasury Statement, Table 1 (fiscal year to date)"
   },
   "fytdOutlaysB": {
-    "value": 7395.89687127893,
-    "asOf": "2026-10-31",
+    "value": 1312.68083220319,
+    "asOf": "2026-11-30",
     "source": "Treasury Fiscal Data: Monthly Treasury Statement, Table 1 (fiscal year to date)"
   },
   "fytdDeficitB": {
-    "value": 1992.5689656853501,
-    "asOf": "2026-10-31",
+    "value": 586.6412463545099,
+    "asOf": "2026-11-30",
     "source": "Treasury Fiscal Data: Monthly Treasury Statement, Table 1 (fiscal year to date)"
   }
 }
