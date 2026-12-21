@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-15T10:49:01.819Z",
+  "updatedAt": "2026-12-21T21:40:48.890Z",
   "seed": false,
   "totalDebtB": {
-    "value": 40808.018192972595,
-    "asOf": "2026-12-11",
+    "value": 40858.69436682434,
+    "asOf": "2026-12-18",
     "source": "Treasury Fiscal Data: Debt to the Penny"
   },
   "debtHeldByPublicB": {
-    "value": 33041.15439021856,
-    "asOf": "2026-12-11",
+    "value": 33077.4431553351,
+    "asOf": "2026-12-18",
     "source": "Treasury Fiscal Data: Debt to the Penny"
   },
   "intragovDebtB": {
-    "value": 7766.86380275403,
-    "asOf": "2026-12-11",
+    "value": 7781.251211489241,
+    "asOf": "2026-12-18",
     "source": "Treasury Fiscal Data: Debt to the Penny"
   },
   "debtSubjectToLimitB": {
-    "value": 40604.554,
-    "asOf": "2026-12-11",
+    "value": 40655.525,
+    "asOf": "2026-12-18",
     "source": "Treasury Fiscal Data: Daily Treasury Statement, Debt Subject to Limit"
   },
   "debtLimitB": {
     "value": 41103.996,
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-18",
     "source": "Treasury Fiscal Data: Daily Treasury Statement, Debt Subject to Limit"
   },
   "avgInterestRate": {
@@ -32,18 +32,18 @@
     "source": "Treasury Fiscal Data: Average Interest Rates on U.S. Treasury Securities"
   },
   "yield2y": {
-    "value": 0.0472,
-    "asOf": "2026-12-14",
+    "value": 0.048600000000000004,
+    "asOf": "2026-12-21",
     "source": "U.S. Treasury daily par yield curve rates"
   },
   "yield10y": {
-    "value": 0.048600000000000004,
-    "asOf": "2026-12-14",
+    "value": 0.050199999999999995,
+    "asOf": "2026-12-21",
     "source": "U.S. Treasury daily par yield curve rates"
   },
   "yield30y": {
-    "value": 0.0524,
-    "asOf": "2026-12-14",
+    "value": 0.0541,
+    "asOf": "2026-12-21",
     "source": "U.S. Treasury daily par yield curve rates"
   },
   "fytdReceiptsB": {
